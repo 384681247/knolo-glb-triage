@@ -1,0 +1,21 @@
+{
+  "short-transfer": [
+    {
+      "rule": "GLB-C01",
+      "detail": "header magic/version/length"
+    }
+  ],
+  "external-texture": [
+    {
+      "rule": "GLB-T02",
+      "detail": "mesh 0 primitive 0 baseColorTexture: external URI; package availability not verified (no fetch)"
+    }
+  ],
+  "missing-uv-set": [
+    {
+      "rule": "GLB-U03",
+      "detail": "mesh 0 primitive 0 baseColorTexture: missing or invalid TEXCOORD_1"
+    }
+  ],
+  "reference-pass": []
+}

@@ -1,0 +1,15 @@
+test_external (test_preflight.Tests.test_external) ... ok
+test_invalid_image (test_preflight.Tests.test_invalid_image) ... ok
+test_invalid_texture (test_preflight.Tests.test_invalid_texture) ... ok
+test_magic (test_preflight.Tests.test_magic) ... ok
+test_missing_uv_accessor (test_preflight.Tests.test_missing_uv_accessor) ... ok
+test_transform_override (test_preflight.Tests.test_transform_override) ... ok
+test_truncated (test_preflight.Tests.test_truncated) ... ok
+test_unknown_required (test_preflight.Tests.test_unknown_required) ... ok
+test_uv (test_preflight.Tests.test_uv) ... ok
+test_valid_reference (test_preflight.Tests.test_valid_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

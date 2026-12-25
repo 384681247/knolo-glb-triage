@@ -1,0 +1,5 @@
+knolo-mcp: serving stdio
+short-transfer: GLB-C01, verified receipt qr_068ef7f8a96143f3bf9c0919
+external-texture: GLB-T02, verified receipt qr_828550a9e80442e6a3dada1c
+missing-uv-set: GLB-U03, verified receipt qr_d16665a2f58c4cf4bcc339f7
+tampered image rejected
